@@ -1,0 +1,54 @@
+body {
+    background-color: #ffffff;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* Card container */
+.auth-container {
+    width: 380px;
+    background-color: #fff;
+    padding: 40px 35px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* Title */
+.title {
+    margin-bottom: 40px;
+    font-weight: bold;
+}
+
+/* Image */
+.loading-img {
+    width: 90px;
+    margin-bottom: 20px;
+}
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-top: 15px;
+    color: #333;
+}
+
+/* Info text */
+.info-text {
+    font-size: 14px;
+    margin-top: 10px;
+    color: #333;
+}
+
+/* Buttons */
+.auth-btn {
+    background-color: #D3B683;
+    color: #000;
+    font-size: 16px;
+    padding: 10px 0;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.auth-btn:hover {
+    background-color: #333;
+    color: #fff;
+}
